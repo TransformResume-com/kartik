@@ -16,6 +16,14 @@ A classic single-column CV on US Letter with a centred navy name and contact lin
 
 No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+Students and graduates of Kartik writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Kartik resume template, Kartik resume, Kartik CV, US Letter resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
